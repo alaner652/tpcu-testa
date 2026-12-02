@@ -80,7 +80,7 @@ flowchart LR
 | [server/](server/) | Backend: Spring Boot, Flyway, Spring Session (JDBC) |
 | [deploy/](deploy/) | Nginx config, backup script, environment template, smoke test |
 | [docs/](docs/) | Guides and design documents ([index](docs/README.md)) |
-| [tools/](tools/) | Developer tools (local AI model evaluation, screenshot capture) |
+| [tools/](tools/) | Developer tools (local AI model evaluation, screenshot capture, recording the manual's clips) |
 
 ## Roles
 

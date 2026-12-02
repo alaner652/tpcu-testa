@@ -32,7 +32,7 @@ Testa's first target is a school admission exam: a few hundred candidates in com
 | HTTPS | Both TLS at a reverse proxy (with real client IPs and forged `X-Forwarded-For` ignored) and TLS on the VM (`deploy/https.yml`) |
 | Backup | Daily dump restored into an emptied database |
 | Browser | Every page in Chromium at 1440 px and 390 px (candidate pages also at 320 px); see [Screenshots](screenshots.md) |
-| Automated tests | 65 backend integration tests against real PostgreSQL (Testcontainers) and 25 frontend unit tests, run by GitHub Actions on every push |
+| Automated tests | 68 backend integration tests against real PostgreSQL (Testcontainers) and 25 frontend unit tests, run by GitHub Actions on every push |
 
 ## Before production
 

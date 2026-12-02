@@ -80,7 +80,7 @@ flowchart LR
 | [server/](server/) | 後端：Spring Boot、Flyway、Spring Session（JDBC） |
 | [deploy/](deploy/) | Nginx 設定、備份腳本、環境變數範本、整場測試 |
 | [docs/](docs/) | 指南與設計文件（[目錄](docs/README.zh-TW.md)） |
-| [tools/](tools/) | 開發工具（本地 AI 模型評測、截圖） |
+| [tools/](tools/) | 開發工具（本地 AI 模型評測、截圖、錄製操作手冊的短片） |
 
 ## 角色
 
